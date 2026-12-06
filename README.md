@@ -1,10 +1,10 @@
-# APX-Protocole
+# AKX protocol
 
-Un échange de clés à base de bruit, écrit pour apprendre comment on fabrique une clé commune que même un ordinateur quantique aurait du mal à retrouver.
+AKX (Astroclasse Keys Exchange) est un échange de clés à base de bruit, écrit pour apprendre comment on fabrique une clé commune que même un ordinateur quantique aurait du mal à retrouver.
 
 Au départ, il y avait un schéma simple : une clé privée pour le PC (105), une pour le serveur (20), et une clé publique (4/21) qui relie les deux par une multiplication. Ça se casse tout de suite, puisqu'on divise aussi facilement qu'on multiplie. La suite du projet remplace la multiplication par du bruit : on publie un produit de matrices auquel on ajoute de petites erreurs tirées au hasard, et retrouver le secret à partir de là est un problème qu'on ne sait pas résoudre rapidement. Il s'appelle LWE (Learning With Errors).
 
-Le détail, étape par étape, est dans `Chiffrement APX.pdf`.
+Le détail, étape par étape, est dans `Chiffrement AKX.pdf`.
 
 ## Le code
 
