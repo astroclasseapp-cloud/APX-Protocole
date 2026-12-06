@@ -71,8 +71,6 @@ Plusieurs limites restent à traiter :
 
 Le projet sert à apprendre, tester et documenter le mécanisme. Pour un usage réel, il faut utiliser des bibliothèques et des protocoles éprouvés plutôt que ce prototype.
 
-Écrit avec l’aide de Claude (Anthropic).
-
 ## Licence
 
 MIT, voir le fichier `LICENSE`.
